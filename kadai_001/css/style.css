@@ -1,0 +1,163 @@
+/* 文章・コピーライトの文字サイズ：18px */
+body {
+  color: #000;
+  background-color: #fff;
+  font-size: 18px;
+}
+
+header {
+  width: 100%;
+  max-width: 1080px;
+  display: flex;
+  justify-content: space-between;
+  margin: 30px auto;
+}
+
+#logo {
+  border: #000 1px solid;
+  padding: 2px 24px;
+  font-weight: bold;
+  font-size: 32px;
+  text-decoration: none;
+  color: #000;
+  margin-left: 15px;
+}
+
+/* ナビゲーションの文字サイズ：34px */
+nav {
+  font-weight: bold;
+  align-content: center;
+  margin-right: 15px;
+}
+
+nav > a {
+  text-decoration: none;
+  color: #000;
+  font-size: 34px;
+  margin-left: 32px;
+}
+
+#main-visual > img {
+  width: 100%;
+}
+
+/* 見出しの文字サイズ：34px */
+.section-title {
+  text-align: center;
+  font-weight: bold;
+  font-size: 34px;
+  padding: 30px 0;
+}
+
+#about {
+  width: 100%;
+  max-width: 840px;
+  margin: 0 auto;
+}
+
+#about > div {
+  display: flex;
+  justify-content: space-between;
+}
+
+#about img {
+  border-radius: 50%;
+  padding: 0 10px;
+}
+
+/* 名前（Kazuki Asahina）の文字サイズ：24px */
+#about h3 {
+  font-size: 24px;
+}
+
+#about > div > div {
+  align-content: center;
+}
+
+#works {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+#works > div {
+  display: flex;
+  column-gap: 16px;
+}
+
+#works > div > div {
+  width: 33%;
+}
+
+#works img {
+  width: 100%;
+}
+
+#works p {
+  margin: 0;
+}
+
+footer {
+  margin-top: 80px;
+}
+
+footer > p {
+  text-align: center;
+}
+
+/* スマートフォン - ～最大767px */
+@media screen and (max-width: 767px) {
+  header {
+    max-width: 100%;
+  }
+  #logo {
+    padding: 0px 18px;
+    font-size: 28px;
+  } 
+
+  nav > a {
+    font-size: 22px;
+    margin: 0 10px;
+  }
+
+  .section-title {
+    font-size: 28px;
+    padding: 15px 0;
+  }
+
+  #about {
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  #about > div {
+    flex-direction: column;
+    align-items: center;
+  }
+  #about img {
+    width: 50%;
+    margin-right: 0;
+  }
+
+  #works {
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  #works > div {
+    flex-direction: column;
+  }
+
+  #works > div > div {
+    width: 100%; 
+    margin-bottom: 40px;
+  } 
+
+  #works p {
+    text-align: center;
+  }
+
+  footer {
+    margin: 0;
+  }  
+}
